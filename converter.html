@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!-- Link CSS file -->
+        <link rel="stylesheet" href="converter.css">
+    </head>
+    <body>
+        <!-- Top section with title, input and button -->
+        <div id="hero">
+            <h1>Metric/Imperial Unit Conversion</h1>
+            <input type="number" id="inp">
+            <button id="convert-btn">Convert</button>
+        </div>
+        
+        <!-- Conversion results section -->
+        <div id="converter">
+            <!-- Length conversion -->
+            <div id="meter-feet">
+                <h2>Length (Meter/Feet)</h2>
+                <p>Enter a value above to see meter ↔ feet conversion</p>
+            </div>
+            <!-- Volume conversion -->
+            <div id="liters-gallons">
+                <h2>Volume (Liters/Gallons)</h2>
+                <p>Enter a value above to see liter ↔ gallon conversion</p>
+            </div>
+            <!-- Mass conversion -->
+            <div id="kilograms-pounds">
+                <h2>Mass (Kilograms/Pounds)</h2>
+                <p>Enter a value above to see kilogram ↔ pound conversion</p>
+            </div>
+        </div>
+        
+        <!-- Link JavaScript file -->
+        <script src="converter.js"></script>
+    </body>
+</html>

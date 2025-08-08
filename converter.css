@@ -1,0 +1,115 @@
+/* Basic page styling */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #F4F4F4;
+    text-align: center;
+}
+
+/* Main title styling */
+h1 {
+    font-weight: 600;
+    margin: 0;
+    margin-bottom: 20px;
+    padding: 15px 0 10px 0;
+    font-size: 2.2rem;
+    color: white;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Top section with gradient background */
+#hero {
+    width: 100%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 50px 0;
+    text-align: center;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Input and button styling */
+#hero input, #hero button {
+    width: 220px;
+    height: 50px;
+    margin: 12px;
+    border-radius: 12px;
+    font-size: 16px;
+    border: none;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+/* Input field styling */
+#hero input {
+    background: white;
+    text-align: center;
+    color: #333;
+    border: 2px solid transparent;
+}
+
+/* Input focus effect */
+#hero input:focus {
+    outline: none;
+    border-color: #FFD700;
+    box-shadow: 0 3px 20px rgba(255,215,0,0.3);
+    transform: translateY(-1px);
+}
+
+/* Convert button styling */
+#hero button {
+    background: linear-gradient(45deg, #FF6B6B, #4ECDC4);
+    color: white;
+    cursor: pointer;
+    font-weight: bolder;
+    font-size: larger;
+    letter-spacing: 0.5px;
+}
+
+/* Button hover effect */
+#hero button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+    background: linear-gradient(45deg, #FF5252, #26C6DA);
+}
+
+/* Results section styling */
+#converter {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: #1F2937;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+/* Length conversion box */
+#meter-feet {
+    height: 90px;
+    border: 2px solid #E5E7EB;
+    border-radius: 5px;
+    padding: 10px 0 30px 0;
+    margin: 0 50px;
+    background: white;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Volume conversion box */
+#liters-gallons {
+    height: 90px;
+    border: 2px solid #E5E7EB;
+    border-radius: 5px;
+    padding: 10px 0 30px 0;
+    margin: 0 50px;
+    background: white;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Mass conversion box */
+#kilograms-pounds {
+    height: 90px;
+    border: 2px solid #E5E7EB;
+    border-radius: 5px;
+    padding: 10px 0 30px 0;
+    margin: 0 50px;
+    background: white;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
