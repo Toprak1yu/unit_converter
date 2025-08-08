@@ -1,4 +1,4 @@
-# Unit Converter
+# 📏 Unit Converter
 
 A simple web application that converts between metric and imperial units.
 
